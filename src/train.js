@@ -85,3 +85,10 @@ console.log(palindromCheck("son")); // false
 - Error handling 
 
 */
+
+/* 
+Traditional Api
+Rest Api 
+GraphQl Api
+.....
+*/
