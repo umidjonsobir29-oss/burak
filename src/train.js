@@ -118,3 +118,22 @@ function calculateSumOfNumbers(arr) {
 const result = calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]);
 console.log("result:", result);
 // 45
+
+
+// TASK P:
+
+// Parametr sifatida yagona object qabul qiladigan function yozing.
+// Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+
+
+function objectToArray(obj) {
+    let result = [];
+
+    for (let key in obj) {
+        result.push([key, obj[key]]);
+    }
+
+    return result;
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
