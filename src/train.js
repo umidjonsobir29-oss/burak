@@ -137,3 +137,9 @@ function objectToArray(obj) {
 }
 
 console.log(objectToArray({ a: 10, b: 20 }));
+
+
+/*
+ Traditional FD => BSSR (Admin) => EJS
+ Modern FD      => SPA (Users' application) => REACT
+ */
