@@ -143,3 +143,23 @@ console.log(objectToArray({ a: 10, b: 20 }));
  Traditional FD => BSSR (Admin) => EJS
  Modern FD      => SPA (Users' application) => REACT
  */
+
+//  TASK Q:
+
+// Shunday function yozing, u 2 ta parametrga ega bo'lib
+// birinchisi object, ikkinchisi string bo'lsin.
+// Agar qabul qilinayotgan ikkinchi string, objectning
+// biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+
+function hasProperty(obj, str) {
+    for (let key in obj) {
+        if (key === str) {
+            return true;
+        }
+    }
+    return false;
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
+
+
